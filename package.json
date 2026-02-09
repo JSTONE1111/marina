@@ -21,11 +21,11 @@
   "dependencies": {
     "@ionio-lang/ionio": "^0.5.3",
     "@metamask/safe-event-emitter": "^2.0.0",
-    "@sentry/browser": "^7.13.0",
+    "@sentry/browser": "^7.119.1",
     "@tailwindcss/postcss7-compat": "^2.1.2",
     "@vulpemventures/secp256k1-zkp": "3.1.0",
     "autoprefixer": "^9.8.6",
-    "axios": "^0.21.2",
+    "axios": "^1.13.5",
     "bip32": "^3.0.1",
     "bip39": "^3.0.4",
     "bitcoinjs-message": "^2.2.0",
@@ -44,7 +44,7 @@
     "marina-provider": "^3.0.1",
     "moment": "^2.29.4",
     "path-browserify": "^1.0.1",
-    "postcss": "^7.0.35",
+    "postcss": "^8.4.31",
     "qrcode.react": "^1.0.1",
     "react": "^18.2.0",
     "react-combine-reducers": "^1.1.1",
@@ -110,8 +110,8 @@
     "ts-loader": "^9.2.4",
     "typescript": "^4.3.5",
     "web-ext": "^7.6.0",
-    "webpack": "^5.47.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^4.7.2",
-    "ws": "^8.12.0"
+    "ws": "^8.17.1"
   }
 }
